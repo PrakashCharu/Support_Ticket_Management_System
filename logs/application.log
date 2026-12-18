@@ -1,0 +1,1800 @@
+2026-12-17 22:43:59 | INFO | support_ticket_app | User logged out: user_id=3
+2026-12-17 22:44:32 | WARNING | support_ticket_app | Request validation failed: method=POST path=/register
+2026-12-17 22:45:01 | INFO | support_ticket_app | User registered successfully: user_id=4
+2026-12-17 22:45:01 | INFO | support_ticket_app | Registration completed through API: user_id=4
+2026-12-17 22:45:22 | INFO | support_ticket_app | Successful login: user_id=4 role=user
+2026-12-17 22:46:48 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/tickets/3
+2026-12-17 22:46:54 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/tickets/3
+2026-12-17 22:47:12 | INFO | support_ticket_app | User viewed their tickets: user_id=4 count=0
+2026-12-17 22:47:35 | INFO | support_ticket_app | User viewed their tickets: user_id=4 count=0
+2026-12-17 22:48:03 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/2 status=403
+2026-12-17 22:51:10 | INFO | support_ticket_app | Ticket created: ticket_id=3 user_id=4
+2026-12-17 22:51:37 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/tickets/3
+2026-12-17 22:52:28 | INFO | support_ticket_app | Ticket updated using PATCH: ticket_id=3 user_id=4
+2026-12-17 22:52:41 | INFO | support_ticket_app | User viewed their tickets: user_id=4 count=1
+2026-12-17 23:02:18 | INFO | support_ticket_app | User logged out: user_id=4
+2026-12-17 23:02:52 | INFO | support_ticket_app | Successful login: user_id=3 role=user
+2026-12-17 23:03:15 | INFO | support_ticket_app | Ticket list cache miss: user_id=3
+2026-12-17 23:03:50 | INFO | support_ticket_app | Ticket list cache hit: user_id=3
+2026-12-17 23:06:34 | INFO | support_ticket_app | User logged out: user_id=3
+2026-12-17 23:06:50 | INFO | support_ticket_app | Successful login: user_id=2 role=admin
+2026-12-17 23:07:35 | INFO | support_ticket_app | Admin viewed all users: admin_id=2
+2026-12-17 23:07:58 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=2
+2026-12-17 23:08:37 | INFO | support_ticket_app | Admin updated ticket: ticket_id=1 admin_id=2
+2026-12-17 23:09:06 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=2
+2026-12-17 23:09:30 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/admin/tickets/1
+2026-12-17 23:11:48 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/admin/tickets/1
+2026-12-17 23:12:50 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=2
+2026-12-17 23:13:14 | INFO | support_ticket_app | Admin updated ticket: ticket_id=1 admin_id=2
+2026-12-17 23:13:22 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=2
+2026-12-17 23:26:14 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:26:15 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:26:15 | INFO | support_ticket_app | Admin viewed all users: admin_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:15 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-17 23:26:15 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/dashboard status=403
+2026-12-17 23:26:15 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:15 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-17 23:26:15 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/users status=403
+2026-12-17 23:26:15 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:15 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:15 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-17 23:26:15 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/tickets status=403
+2026-12-17 23:26:16 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:26:16 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-17 23:26:16 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=2
+2026-12-17 23:26:16 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=1
+2026-12-17 23:26:16 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:26:16 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-17 23:26:16 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=2
+2026-12-17 23:26:16 | INFO | support_ticket_app | Admin updated ticket: ticket_id=1 admin_id=1
+2026-12-17 23:26:16 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:26:16 | WARNING | support_ticket_app | HTTP request rejected: method=PATCH path=/admin/tickets/99999 status=404
+2026-12-17 23:26:16 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:16 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:17 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:17 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:17 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/register status=409
+2026-12-17 23:26:17 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:17 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:17 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:17 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:17 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:17 | WARNING | support_ticket_app | Failed login attempt: invalid credentials.
+2026-12-17 23:26:17 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-17 23:26:17 | WARNING | support_ticket_app | Failed login attempt: account not found.
+2026-12-17 23:26:17 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-17 23:26:17 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:17 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:17 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:17 | INFO | support_ticket_app | User logged out: user_id=1
+2026-12-17 23:26:17 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets status=401
+2026-12-17 23:26:17 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets status=401
+2026-12-17 23:26:18 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:18 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:18 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/999 status=404
+2026-12-17 23:26:18 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:18 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:18 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:18 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-17 23:26:18 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 266, in list_my_tickets
+    tickets = get_user_tickets(db, current_user.id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated database failure
+2026-12-17 23:26:19 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:19 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:19 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:19 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Ticket viewed: ticket_id=1 user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:19 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:19 | INFO | support_ticket_app | Ticket updated using PUT: ticket_id=1 user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:20 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Ticket updated using PATCH: ticket_id=1 user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:20 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Ticket deleted: ticket_id=1 user_id=1
+2026-12-17 23:26:20 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/1 status=404
+2026-12-17 23:26:20 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:20 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/99999 status=404
+2026-12-17 23:26:20 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/tickets status=401
+2026-12-17 23:26:20 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:20 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:20 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-17 23:26:21 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:21 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:21 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:21 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-17 23:26:21 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:21 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:21 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:21 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:21 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/tickets/1
+2026-12-17 23:26:21 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:26:21 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:26:21 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:26:21 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:26:21 | INFO | support_ticket_app | User registered successfully: user_id=2
+2026-12-17 23:26:21 | INFO | support_ticket_app | Registration completed through API: user_id=2
+2026-12-17 23:26:21 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-17 23:26:21 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/1 status=403
+2026-12-17 23:33:10 | INFO | support_ticket_app | Successful login: user_id=2 role=admin
+2026-12-17 23:33:15 | INFO | support_ticket_app | Successful login: user_id=2 role=admin
+2026-12-17 23:33:27 | WARNING | support_ticket_app | Failed login attempt: invalid credentials.
+2026-12-17 23:33:27 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-17 23:34:18 | INFO | support_ticket_app | Ticket deleted: ticket_id=2 user_id=2
+2026-12-17 23:34:42 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/5 status=404
+2026-12-17 23:39:03 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:39:03 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:39:03 | INFO | support_ticket_app | Admin viewed all users: admin_id=1
+2026-12-17 23:39:03 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:03 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:03 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:03 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:03 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:03 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-17 23:39:03 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/dashboard status=403
+2026-12-17 23:39:04 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:04 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:04 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:04 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-17 23:39:04 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/users status=403
+2026-12-17 23:39:04 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:04 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:04 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:04 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-17 23:39:04 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/tickets status=403
+2026-12-17 23:39:04 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:39:04 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-17 23:39:04 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=2
+2026-12-17 23:39:04 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=1
+2026-12-17 23:39:05 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:39:05 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-17 23:39:05 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=2
+2026-12-17 23:39:05 | INFO | support_ticket_app | Admin updated ticket: ticket_id=1 admin_id=1
+2026-12-17 23:39:05 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-17 23:39:05 | WARNING | support_ticket_app | HTTP request rejected: method=PATCH path=/admin/tickets/99999 status=404
+2026-12-17 23:39:05 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:05 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:05 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:05 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:05 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/register status=409
+2026-12-17 23:39:05 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:05 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:05 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:05 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:05 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:05 | WARNING | support_ticket_app | Failed login attempt: invalid credentials.
+2026-12-17 23:39:05 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-17 23:39:06 | WARNING | support_ticket_app | Failed login attempt: account not found.
+2026-12-17 23:39:06 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-17 23:39:06 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:06 | INFO | support_ticket_app | User logged out: user_id=1
+2026-12-17 23:39:06 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets status=401
+2026-12-17 23:39:06 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets status=401
+2026-12-17 23:39:06 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:06 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:06 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/999 status=404
+2026-12-17 23:39:06 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:06 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:06 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:07 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-17 23:39:07 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 266, in list_my_tickets
+    tickets = get_user_tickets(db, current_user.id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated database failure
+2026-12-17 23:39:07 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:07 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:07 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:07 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:07 | INFO | support_ticket_app | Ticket viewed: ticket_id=1 user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:08 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Ticket updated using PUT: ticket_id=1 user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:08 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Ticket updated using PATCH: ticket_id=1 user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:08 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Ticket deleted: ticket_id=1 user_id=1
+2026-12-17 23:39:08 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/1 status=404
+2026-12-17 23:39:08 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:08 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:08 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/99999 status=404
+2026-12-17 23:39:09 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/tickets status=401
+2026-12-17 23:39:09 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:09 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:09 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:09 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-17 23:39:09 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:09 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:09 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:09 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-17 23:39:09 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:09 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:09 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:09 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:09 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/tickets/1
+2026-12-17 23:39:10 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-17 23:39:10 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-17 23:39:10 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-17 23:39:10 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-17 23:39:10 | INFO | support_ticket_app | User registered successfully: user_id=2
+2026-12-17 23:39:10 | INFO | support_ticket_app | Registration completed through API: user_id=2
+2026-12-17 23:39:10 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-17 23:39:10 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/1 status=403
+2026-12-18 21:01:04 | INFO | support_ticket_app | User registered successfully: user_id=5
+2026-12-18 21:01:04 | INFO | support_ticket_app | Registration completed through API: user_id=5
+2026-12-18 21:08:47 | INFO | support_ticket_app | Successful login: user_id=5 role=user
+2026-12-18 21:22:08 | INFO | support_ticket_app | Ticket created: ticket_id=4 user_id=5
+2026-12-18 21:26:42 | INFO | support_ticket_app | Ticket list cache miss: user_id=5
+2026-12-18 21:28:10 | INFO | support_ticket_app | Ticket list cache hit: user_id=5
+2026-12-18 21:29:40 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/1 status=403
+2026-12-18 21:30:12 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/5 status=404
+2026-12-18 21:30:49 | INFO | support_ticket_app | Ticket viewed: ticket_id=4 user_id=5
+2026-12-18 21:34:00 | INFO | support_ticket_app | Ticket updated using PUT: ticket_id=4 user_id=5
+2026-12-18 21:37:38 | INFO | support_ticket_app | Ticket updated using PATCH: ticket_id=4 user_id=5
+2026-12-18 21:42:21 | INFO | support_ticket_app | User dashboard accessed: user_id=5, total_tickets=1
+2026-12-18 21:46:12 | INFO | support_ticket_app | Ticket created: ticket_id=5 user_id=5
+2026-12-18 21:46:41 | INFO | support_ticket_app | Ticket deleted: ticket_id=5 user_id=5
+2026-12-18 21:49:27 | INFO | support_ticket_app | User logged out: user_id=5
+2026-12-18 21:52:52 | INFO | support_ticket_app | Successful login: user_id=2 role=admin
+2026-12-18 21:56:20 | INFO | support_ticket_app | Admin dashboard accessed: admin_id=2, total_users=5, total_tickets=3
+2026-12-18 21:58:01 | INFO | support_ticket_app | Admin viewed all users: admin_id=2
+2026-12-18 22:00:08 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=2
+2026-12-18 22:02:16 | WARNING | support_ticket_app | HTTP request rejected: method=PATCH path=/admin/tickets/5 status=404
+2026-12-18 22:02:30 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=2
+2026-12-18 22:02:44 | INFO | support_ticket_app | Admin updated ticket: ticket_id=4 admin_id=2
+2026-12-18 22:05:17 | INFO | support_ticket_app | Admin updated ticket: ticket_id=4 admin_id=2
+2026-12-18 22:08:03 | INFO | support_ticket_app | Ticket deleted: ticket_id=4 user_id=2
+2026-12-18 22:11:21 | WARNING | support_ticket_app | Request validation failed: method=POST path=/register
+2026-12-18 22:14:34 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/register status=409
+2026-12-18 22:16:18 | WARNING | support_ticket_app | Request validation failed: method=POST path=/register
+2026-12-18 22:18:00 | WARNING | support_ticket_app | Failed login attempt: invalid credentials.
+2026-12-18 22:18:00 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-18 22:20:06 | WARNING | support_ticket_app | Failed login attempt: account not found.
+2026-12-18 22:20:06 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-18 22:21:51 | INFO | support_ticket_app | User logged out: user_id=2
+2026-12-18 22:22:05 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/dashboard status=401
+2026-12-18 22:25:51 | INFO | support_ticket_app | Successful login: user_id=4 role=user
+2026-12-18 22:26:15 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=4 role=user
+2026-12-18 22:26:15 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/dashboard status=403
+2026-12-18 22:33:25 | INFO | support_ticket_app | Ticket created: ticket_id=4 user_id=4
+2026-12-18 22:35:03 | INFO | support_ticket_app | Ticket viewed: ticket_id=3 user_id=4
+2026-12-18 22:35:25 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/1 status=403
+2026-12-18 22:39:01 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-18 22:41:28 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-18 22:45:22 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-18 22:50:08 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/99 status=404
+2026-12-18 22:52:48 | WARNING | support_ticket_app | HTTP request rejected: method=PUT path=/tickets/99 status=404
+2026-12-18 22:55:16 | WARNING | support_ticket_app | HTTP request rejected: method=DELETE path=/tickets/99 status=404
+2026-12-18 22:57:11 | INFO | support_ticket_app | Ticket list cache miss: user_id=4
+2026-12-18 22:57:39 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/tickets/4
+2026-12-18 22:59:57 | INFO | support_ticket_app | User logged out: user_id=4
+2026-12-18 23:00:17 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/dashboard status=401
+2026-12-18 23:02:35 | INFO | support_ticket_app | Successful login: user_id=4 role=user
+2026-12-18 23:03:01 | INFO | support_ticket_app | Ticket list cache miss: user_id=4
+2026-12-18 23:03:24 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=4 role=user
+2026-12-18 23:03:24 | WARNING | support_ticket_app | HTTP request rejected: method=PATCH path=/admin/tickets/4 status=403
+2026-12-18 23:05:34 | WARNING | support_ticket_app | Request validation failed: method=POST path=/register
+2026-12-18 23:08:36 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:08:36 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:08:36 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/999 status=404
+2026-12-18 23:08:36 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:08:36 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:08:36 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:08:36 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-18 23:08:36 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 266, in list_my_tickets
+    tickets = get_user_tickets(db, current_user.id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated database failure
+2026-12-18 23:14:53 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:14:53 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:14:53 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:14:53 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-18 23:14:54 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:14:54 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:14:54 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:14:54 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/999 status=404
+2026-12-18 23:14:54 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:14:54 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:14:54 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:14:54 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:14:54 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:14:54 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:14:54 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:14:54 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-18 23:14:54 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 266, in list_my_tickets
+    tickets = get_user_tickets(db, current_user.id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated database failure
+2026-12-18 23:14:55 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:14:55 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:14:55 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:14:55 | ERROR | support_ticket_app | Unexpected application error: method=POST path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 225, in create_new_ticket
+    ticket = create_ticket(db, ticket_data, current_user.id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket creation failure
+2026-12-18 23:14:55 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:14:55 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:14:55 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:14:55 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:14:55 | ERROR | support_ticket_app | Unexpected application error: method=PUT path=/tickets/1
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 308, in replace_ticket
+    updated_ticket = update_ticket(db, ticket, ticket_data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket update failure
+2026-12-18 23:14:55 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:14:55 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:14:55 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:14:55 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:14:55 | ERROR | support_ticket_app | Unexpected application error: method=DELETE path=/tickets/1
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 359, in remove_ticket
+    delete_ticket(db, ticket)
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket deletion failure
+2026-12-18 23:14:56 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:14:56 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:14:56 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:14:56 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 535, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 764, in solve_dependencies
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 805, in solve_dependencies
+    solved = await run_in_threadpool(call, **solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\tests\test_mocking.py", line 305, in failing_database
+    raise RuntimeError("Simulated database dependency failure")
+RuntimeError: Simulated database dependency failure
+2026-12-18 23:17:42 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:17:42 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:17:42 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:17:42 | ERROR | support_ticket_app | Unexpected application error: method=POST path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 225, in create_new_ticket
+    ticket = create_ticket(db, ticket_data, current_user.id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket creation failure
+2026-12-18 23:21:33 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:21:33 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:21:33 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:21:33 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-18 23:21:33 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 266, in list_my_tickets
+    tickets = get_user_tickets(db, current_user.id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated database failure
+2026-12-18 23:24:01 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:24:01 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:24:02 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:24:02 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:24:02 | ERROR | support_ticket_app | Unexpected application error: method=PUT path=/tickets/1
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 308, in replace_ticket
+    updated_ticket = update_ticket(db, ticket, ticket_data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket update failure
+2026-12-18 23:24:30 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:24:30 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:24:30 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:24:30 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:24:30 | ERROR | support_ticket_app | Unexpected application error: method=PUT path=/tickets/1
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 308, in replace_ticket
+    updated_ticket = update_ticket(db, ticket, ticket_data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket update failure
+2026-12-18 23:26:31 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:26:31 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:26:31 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:26:31 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:26:31 | ERROR | support_ticket_app | Unexpected application error: method=DELETE path=/tickets/1
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 359, in remove_ticket
+    delete_ticket(db, ticket)
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket deletion failure
+2026-12-18 23:30:50 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:30:50 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:30:50 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:30:50 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 535, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 764, in solve_dependencies
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 805, in solve_dependencies
+    solved = await run_in_threadpool(call, **solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\tests\test_mocking.py", line 305, in failing_database
+    raise RuntimeError("Simulated database dependency failure")
+RuntimeError: Simulated database dependency failure
+2026-12-18 23:35:44 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-18 23:35:44 | INFO | support_ticket_app | Admin dashboard accessed: admin_id=1, total_users=1, total_tickets=0
+2026-12-18 23:35:44 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-18 23:35:44 | INFO | support_ticket_app | Admin viewed all users: admin_id=1
+2026-12-18 23:35:44 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:44 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:44 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:44 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:44 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:44 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-18 23:35:44 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/dashboard status=403
+2026-12-18 23:35:45 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:45 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:45 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:45 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-18 23:35:45 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/users status=403
+2026-12-18 23:35:45 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:45 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:45 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:45 | WARNING | support_ticket_app | Forbidden admin access attempt: user_id=1 role=user
+2026-12-18 23:35:45 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/admin/tickets status=403
+2026-12-18 23:35:45 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-18 23:35:45 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-18 23:35:45 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=2
+2026-12-18 23:35:45 | INFO | support_ticket_app | Admin viewed all tickets: admin_id=1
+2026-12-18 23:35:46 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-18 23:35:46 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-18 23:35:46 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=2
+2026-12-18 23:35:46 | INFO | support_ticket_app | Admin updated ticket: ticket_id=1 admin_id=1
+2026-12-18 23:35:46 | INFO | support_ticket_app | Successful login: user_id=1 role=admin
+2026-12-18 23:35:46 | WARNING | support_ticket_app | HTTP request rejected: method=PATCH path=/admin/tickets/99999 status=404
+2026-12-18 23:35:46 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:46 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:46 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:46 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:46 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/register status=409
+2026-12-18 23:35:47 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:47 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:47 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:47 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:47 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:47 | WARNING | support_ticket_app | Failed login attempt: invalid credentials.
+2026-12-18 23:35:47 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-18 23:35:47 | WARNING | support_ticket_app | Failed login attempt: account not found.
+2026-12-18 23:35:47 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/login status=401
+2026-12-18 23:35:47 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:47 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:48 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:48 | INFO | support_ticket_app | User logged out: user_id=1
+2026-12-18 23:35:48 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets status=401
+2026-12-18 23:35:48 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets status=401
+2026-12-18 23:35:48 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:48 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:48 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:48 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-18 23:35:48 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:48 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:49 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:49 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/999 status=404
+2026-12-18 23:35:49 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:49 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:49 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:49 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:49 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:49 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:49 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:49 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-18 23:35:49 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 266, in list_my_tickets
+    tickets = get_user_tickets(db, current_user.id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated database failure
+2026-12-18 23:35:50 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:50 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:50 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:50 | ERROR | support_ticket_app | Unexpected application error: method=POST path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 225, in create_new_ticket
+    ticket = create_ticket(db, ticket_data, current_user.id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket creation failure
+2026-12-18 23:35:50 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:50 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:50 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:50 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:50 | ERROR | support_ticket_app | Unexpected application error: method=PUT path=/tickets/1
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 308, in replace_ticket
+    updated_ticket = update_ticket(db, ticket, ticket_data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket update failure
+2026-12-18 23:35:50 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:50 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:51 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:51 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:51 | ERROR | support_ticket_app | Unexpected application error: method=DELETE path=/tickets/1
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 769, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 390, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_api.py", line 251, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\main.py", line 359, in remove_ticket
+    delete_ticket(db, ticket)
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1134, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1138, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1193, in _execute_mock_call
+    raise effect
+RuntimeError: Simulated ticket deletion failure
+2026-12-18 23:35:51 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:51 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:51 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:51 | ERROR | support_ticket_app | Unexpected application error: method=GET path=/tickets
+Traceback (most recent call last):
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\sessions.py", line 92, in __call__
+    await self.app(scope, receive, send_wrapper)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 2965, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 1381, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 179, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\routing.py", line 535, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 764, in solve_dependencies
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\fastapi\dependencies\utils.py", line 805, in solve_dependencies
+    solved = await run_in_threadpool(call, **solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\KIIT\fractal_training\SupportTicketManagement\tests\test_mocking.py", line 305, in failing_database
+    raise RuntimeError("Simulated database dependency failure")
+RuntimeError: Simulated database dependency failure
+2026-12-18 23:35:51 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:51 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:52 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:52 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | Ticket list cache miss: user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:52 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | Ticket viewed: ticket_id=1 user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:52 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:53 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Ticket updated using PUT: ticket_id=1 user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:53 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Ticket updated using PATCH: ticket_id=1 user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:53 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Ticket deleted: ticket_id=1 user_id=1
+2026-12-18 23:35:53 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/1 status=404
+2026-12-18 23:35:53 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:53 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:53 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/99999 status=404
+2026-12-18 23:35:53 | WARNING | support_ticket_app | HTTP request rejected: method=POST path=/tickets status=401
+2026-12-18 23:35:54 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:54 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:54 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:54 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-18 23:35:54 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:54 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:54 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:54 | WARNING | support_ticket_app | Request validation failed: method=POST path=/tickets
+2026-12-18 23:35:54 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:54 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:54 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:54 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:54 | WARNING | support_ticket_app | Request validation failed: method=PATCH path=/tickets/1
+2026-12-18 23:35:55 | INFO | support_ticket_app | User registered successfully: user_id=1
+2026-12-18 23:35:55 | INFO | support_ticket_app | Registration completed through API: user_id=1
+2026-12-18 23:35:55 | INFO | support_ticket_app | Successful login: user_id=1 role=user
+2026-12-18 23:35:55 | INFO | support_ticket_app | Ticket created: ticket_id=1 user_id=1
+2026-12-18 23:35:55 | INFO | support_ticket_app | User registered successfully: user_id=2
+2026-12-18 23:35:55 | INFO | support_ticket_app | Registration completed through API: user_id=2
+2026-12-18 23:35:55 | INFO | support_ticket_app | Successful login: user_id=2 role=user
+2026-12-18 23:35:55 | WARNING | support_ticket_app | HTTP request rejected: method=GET path=/tickets/1 status=403
